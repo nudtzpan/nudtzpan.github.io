@@ -63,7 +63,7 @@ author:
 include:
   - .htaccess
   - _pages
-  - files
+  - list
 exclude:
   - docs
   - google_scholar_crawler
