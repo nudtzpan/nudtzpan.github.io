@@ -1,0 +1,200 @@
+% !TEX TS-program = luatex
+% Awesome Source CV LaTeX Template
+%
+% Author:
+% Christophe Roger (Darwiin)
+% 
+% Modified by:
+% Sebastin Santy
+% This template has been downloaded from:
+% https://github.com/SebastinSanty/Just-Another-Research-CV
+% Template license:
+% CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+
+\documentclass[localFont,alternative]{yaac-another-awesome-cv}
+\usepackage[en-US]{datetime2}
+
+\name{}{Selected Publications}
+\tagline{\vspace{-6mm}}
+%\tagline{Ph.D candidate, National University of Defense Technology}
+\photo{2cm}{uwseal}
+\socialinfo{
+    %\website{}
+	%\email{}
+	%\smartphone{}
+	%\github{}
+	%\address{}
+	\vspace{-3mm}
+}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage[normalem]{ulem}
+\usepackage{soul}
+
+% colored badge: \badge{<background color>}{<text>}
+\newcommand{\badge}[2]{{\setlength{\fboxsep}{1.2pt}\colorbox{#1}{\textcolor{white}{\textup{\textbf{\footnotesize #2}}}}}}
+% outlined badge (for venue ranks): colored frame + colored text on white
+\newcommand{\badgeoutline}[2]{{\setlength{\fboxsep}{1.2pt}\fcolorbox{#1}{white}{\textcolor{#1}{\textup{\textbf{\footnotesize #2}}}}}}
+\newcommand{\firstauthor}{\badge{basecolor}{First Author}}
+\newcommand{\corrauthor}{\badge{TealBlue}{Corresponding Author}}
+\newcommand{\ccfa}{\badgeoutline{BrickRed}{CCF-A}}
+\newcommand{\casqone}{\badgeoutline{ForestGreen}{CAS Q1}}
+% local pdf link
+\newcommand{\pdflink}[1]{[\href{https://nudtzpan.github.io/files/#1}{\small{PDF}}]}
+
+\begin{document}
+	\makecvheader
+    \DTMlangsetup{showdayofmonth=true}
+	\makecvfooter
+		{\textsc{\selectlanguage{english}\today}}
+		{\textsc{Zhiqiang Pan}}
+		{\thepage}
+
+\vspace{10pt}
+
+\begin{publications}
+	\multicolumn{2}{l}{\rule{0pt}{4ex}\textbf{\LARGE Publications}} \\[1mm]
+	\multicolumn{2}{l}{\small{J: Journal \quad C: Conference \quad CCF-A: \textbf{\textit{中国计算机学会推荐A类}} (CCF Rank A) \quad CAS Q1: \textbf{\textit{中科院一区}} (CAS Ranking Zone 1)}} \\[1mm]
+	\multicolumn{2}{l}{\small{First Author / Corresponding Author Only}} \\[1mm]
+	\multicolumn{2}{l}{\textbf{\large In the Year of 2026:}} \\[0.6mm]
+	\publication
+	{\textbf{\textit{面向动态环境的网络链路预测方法}}}{[\href{https://kns.cnki.net/kcms2/article/abstract?v=sb6TFb_dKprX6qtK4AYMBWE0eEQryI882Oc_ZWzA1Mqae2rksx23seUqk1nQ_CFF_9JgcTUhfLe2-BLc8-cvhFKx2KUe9Rgbcjdw_Ong0irXe3Fylz_PhlJpZpKIjhsX8fKngfhoxZUE0RSdY3fEM0Ht8A6GHCb73HDIWwJcL4VMQ1oriFOIiA==&uniplatform=NZKPT&language=CHS}{\small{\linkSymbol}}]~\pdflink{papers/26CNJ-CAGMixer.pdf}}
+	{\underline{\smash{Zhiqiang Pan}}, Fei Cai, Xin Zhang, Wanyu Chen, Taihua Shao, Honghui Chen \firstauthor}
+	{CNJ'26} {\textbf{\textit{指挥与控制学报}}
+	} {J16}
+
+	\publication
+	{Consistency-Guided Evidential Debiasing for Multimodal Recommendation}{[\href{https://www.sciencedirect.com/science/article/abs/pii/S089360802601244X}{\small{\linkSymbol}}]~\pdflink{papers/26NN-CEDRec.pdf}}
+	{Lin Pan, \underline{\smash{Zhiqiang Pan}}\dag, Honghui Chen \corrauthor}
+	{NN'26} {Neural Networks
+	} {J15}
+
+	\multicolumn{2}{l}{\rule{0pt}{2.8ex}\textbf{\large In the Year of 2025:}} \\[0.6mm]
+	\publication
+	{Multimodal Recommender Systems: A Survey of Representation, Modeling, and Optimization}{[\href{https://www.sciencedirect.com/science/article/abs/pii/S156625352501053X}{\small{\linkSymbol}}]~\pdflink{papers/25INFFUS-Survey.pdf}}
+	{Lin Pan, \underline{\smash{Zhiqiang Pan}}\dag, Fei Cai, Honghui Chen \corrauthor}
+	{INFFUS'25} {Information Fusion \casqone
+	} {J14}
+
+	\publication
+	{Light Dynamic Graph Learning on Temporal Networks}{[\href{https://dl.acm.org/doi/abs/10.1145/3745024}{\small{\linkSymbol}}]~\pdflink{papers/25TOIS-LightDyG.pdf}}
+	{\underline{\smash{Zhiqiang Pan}}, Chen Gao, Fei Cai, Honghui Chen, Yong Li \firstauthor}
+	{TOIS'25} {ACM Transactions on Information Systems \ccfa
+	} {J13}
+
+	\publication
+	{On the Cross-Graph Transferability of Dynamic Link Prediction}{~ [\href{https://dl.acm.org/doi/10.1145/3696410.3714712}{\small{\linkSymbol}}]~\pdflink{papers/25WWW-CrossDyG.pdf}}
+	{\underline{\smash{Zhiqiang Pan}}, Chen Gao, Fei Cai, Wanyu Chen, Xin Zhang, Honghui Chen, Yong Li \firstauthor}
+	{WWW'25} {The Web Conference 2025 \ccfa
+	} {C6}
+
+	\publication
+	{Time-aware Graph Learning for Link Prediction on Temporal Networks}{[\href{https://ieeexplore.ieee.org/document/10937920}{\small{\linkSymbol}}]~\pdflink{papers/25TNNLS-TAG.pdf}}
+	{\underline{\smash{Zhiqiang Pan}}, Honghui Chen, Wanyu Chen, Fei Cai, Xinwang Liu \firstauthor}
+	{TNNLS'25} {IEEE Transactions on Neural Networks and Learning Systems \casqone
+	} {J12}
+
+	\multicolumn{2}{l}{\rule{0pt}{2.8ex}\textbf{\large In the Year of 2024:}} \\[0.6mm]
+	\publication
+	{Inductive Link Prediction on Temporal Networks through Causal Inference}{[\href{https://www.sciencedirect.com/science/article/abs/pii/S0020025524011162}{\small{\linkSymbol}}]~\pdflink{papers/24INS-CLIP.pdf}}
+	{\underline{\smash{Zhiqiang Pan}}, Fei Cai, Wanyu Chen, Taihua Shao, Yupu Guo, Honghui Chen \firstauthor}
+	{INS'24} {Information Sciences \casqone
+	} {J11}
+
+	\publication
+	{Correlation-enhanced Dynamic Graph Learning for Temporal Link Prediction}{[\href{https://ieeexplore.ieee.org/document/10570036}{\small{\linkSymbol}}]~\pdflink{papers/24EAIS-CoDyG.pdf}}
+	{Junzhe Chen, \underline{\smash{Zhiqiang Pan}}\dag, Honghui Chen \corrauthor}
+	{EAIS'24} {IEEE International Conference on Evolving and Adaptive Intelligent Systems
+	} {C5}
+
+	\multicolumn{2}{l}{\rule{0pt}{2.8ex}\textbf{\large In the Year of 2023:}} \\[0.6mm]
+	\publication
+	{Distance-aware Learning for Inductive Link Prediction on Temporal Networks}{[\href{https://ieeexplore.ieee.org/document/10319833}{\small{\linkSymbol}}]~\pdflink{papers/23TNNLS-DEAL.pdf}}
+	{\underline{\smash{Zhiqiang Pan}}, Fei Cai, Xinwang Liu, Honghui Chen \firstauthor}
+	{TNNLS'23} {IEEE Transactions on Neural Networks and Learning Systems \casqone
+	} {J10}
+
+	\multicolumn{2}{l}{\rule{0pt}{2.8ex}\textbf{\large In the Year of 2022:}} \\[0.6mm]
+	\publication
+	{Exploring Latent Connections in Graph Neural Networks for Session-based Recommendation}{[\href{https://link.springer.com/article/10.1007/s10791-022-09412-z}{\small{\linkSymbol}}]~\pdflink{papers/22IRJ-SGNNHN.pdf}}
+	{Fei Cai, \underline{\smash{Zhiqiang Pan}}\dag, Chengyu Song, Xin Zhang \corrauthor}
+	{IRJ'22} {Information Retrieval Journal
+	} {J9}
+
+	\publication
+	{Co-Attentive Graph Learning for Session-based Recommendation}{[\href{https://ieeexplore.ieee.org/document/9943878}{\small{\linkSymbol}}]~\pdflink{papers/22DSIT-CAGL.pdf}}
+	{Fei Cai, \underline{\smash{Zhiqiang Pan}}\dag \corrauthor}
+	{DSIT'22} {The 5th International Conference on Data Science and Information Technology
+	} {C4}
+
+	\publication
+	{Session-based Recommendation with an Importance Extraction Module}{[\href{https://link.springer.com/article/10.1007/s00521-022-06966-3}{\small{\linkSymbol}}]~\pdflink{papers/22NCAA-SRIEM+.pdf}}
+	{\underline{\smash{Zhiqiang Pan}}*, Fei Cai, Wanyu Chen*, Honghui Chen \small{(* = Equal Contribution)} \firstauthor}
+	{NCAA'22} {Neural Computing and Applications
+	} {J8}
+
+	\publication
+	{Collaborative Graph Learning for Session-based Recommendation}{[\href{https://dl.acm.org/doi/10.1145/3490479}{\small{\linkSymbol}}]~\pdflink{papers/22TOIS-CGL.pdf}}
+	{\underline{\smash{Zhiqiang Pan}}, Fei Cai, Wanyu Chen, Chonghao Chen, Honghui Chen \firstauthor}
+	{TOIS'22} {ACM Transactions on Information Systems \ccfa
+	} {J7}
+
+	\multicolumn{2}{l}{\rule{0pt}{2.8ex}\textbf{\large In the Year of 2021:}} \\[0.6mm]
+	\publication 
+	{Graph Co-Attentive Session-based Recommendation}{[\href{https://dl.acm.org/doi/abs/10.1145/3486711}{\small{\linkSymbol}}]~\pdflink{papers/21TOIS-GCARM.pdf}}
+	{\underline{\smash{Zhiqiang Pan}}, Fei Cai, Wanyu Chen, Honghui Chen \firstauthor}
+	{TOIS'21} {ACM Transactions on Information Systems \ccfa
+	} {J6}
+
+	\publication
+	{Efficient Graph Collaborative Filtering via Contrastive Learning}{[\href{https://www.mdpi.com/1424-8220/21/14/4666}{\small{\linkSymbol}}]~\pdflink{papers/21Sensors-EGCF.pdf}}
+	{\underline{\smash{Zhiqiang Pan}}, Honghui Chen \firstauthor}
+	{Sensors'21} {Sensors
+	} {J5}
+
+	\publication
+	{Dynamic Graph Learning for Session-Based Recommendation}{[\href{https://www.mdpi.com/2227-7390/9/12/1420}{\small{\linkSymbol}}]~\pdflink{papers/21Mathematics-DGLSR.pdf}}
+	{\underline{\smash{Zhiqiang Pan}}, Wanyu Chen, Honghui Chen \firstauthor}
+	{Mathematics'21} {Mathematics
+	} {J4}
+
+	\publication
+	{Collaborative Knowledge-Enhanced Recommendation with Self-Supervisions}{[\href{https://www.mdpi.com/2227-7390/9/17/2129}{\small{\linkSymbol}}]~\pdflink{papers/21Mathematics-CKER.pdf}}
+	{\underline{\smash{Zhiqiang Pan}}, Honghui Chen \firstauthor}
+	{Mathematics'21} {Mathematics
+	} {J3}
+
+	\multicolumn{2}{l}{\rule{0pt}{2.8ex}\textbf{\large In the Year of 2020:}} \\[0.6mm]
+	\publication
+	{A Hybrid-Preference Neural Model for Basket-Sensitive Item Recommendation}{[\href{https://ieeexplore.ieee.org/document/9294065/}{\small{\linkSymbol}}]~\pdflink{papers/20ACCESS-HPNM.pdf}}
+	{\underline{\smash{Zhiqiang Pan}}, Wanyu Chen, Honghui Chen \firstauthor}
+	{ACCESS'20} {IEEE ACCESS
+	} {J2}
+
+	\publication
+	{Star Graph Neural Networks for Session-based Recommendation}{[\href{https://dl.acm.org/doi/abs/10.1145/3340531.3412014}{\small{\linkSymbol}}]~\pdflink{papers/20CIKM-SGNNHN.pdf}}
+	{\underline{\smash{Zhiqiang Pan}}, Fei Cai, Wanyu Chen, Honghui Chen, Maarten de Rijke \firstauthor}
+	{CIKM'20} {The 29th ACM International Conference on Information and Knowledge Management
+	} {C3}
+
+	\publication
+	{Rethinking Item Importance in Session-based Recommendation}{[\href{https://dl.acm.org/doi/10.1145/3397271.3401274}{\small{\linkSymbol}}]~\pdflink{papers/20SIGIR-SRIEM.pdf}}
+	{\underline{\smash{Zhiqiang Pan}}, Fei Cai, Yanxiang Ling, Maarten de Rijke \firstauthor}
+	{SIGIR'20} {The 43rd International ACM SIGIR Conference on Research and Development in Information Retrieval \ccfa
+	} {C2}
+
+	\publication
+	{An Intent-guided Collaborative Machine for Session-based Recommendation}{[\href{https://dl.acm.org/doi/abs/10.1145/3397271.3401273}{\small{\linkSymbol}}]~\pdflink{papers/20SIGIR-ICMSR.pdf}}
+	{\underline{\smash{Zhiqiang Pan}}, Fei Cai, Yanxiang Ling, Maarten de Rijke \firstauthor}
+	{SIGIR'20} {The 43rd International ACM SIGIR Conference on Research and Development in Information Retrieval \ccfa
+	} {C1}
+
+	\publication
+	{\textbf{\textit{军事信息主动推荐系统框架研究}}}{[\href{https://d.wanfangdata.com.cn/periodical/hlyzhkz202004035}{\small{\linkSymbol}}]~\pdflink{papers/20CNJ-Active.pdf}}
+	{\underline{\smash{Zhiqiang Pan}}, Zheng Deng, Honghui Chen \firstauthor}
+	{CNJ'20} {\textbf{\textit{火力指挥与控制}}
+	} {J1}
+
+\end{publications}
+
+\end{document}
