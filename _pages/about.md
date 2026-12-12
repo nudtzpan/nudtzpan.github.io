@@ -12,7 +12,7 @@ redirect_from:
 
 # 😊 About Me
 
-I am currently a lecturer at the National Key Laboratory of Information Systems Engineering (信息系统工程全国重点实验室), College of Systems Engineering (系统工程学院), National University of Defense Technology. I am also a postdoctoral researcher at the Lab for Data Science (数据科学实验室), School of Artificial Intelligence and Data Science (人工智能与数据科学学院), University of Science and Technology of China, advised by Prof. [Yaonan Wang (王耀南)](https://ngcee.hnu.edu.cn/szdw/dsdw/xnbssds/rgzn/wyn.htm) and Prof. [Xiangnan He (何向南)](https://hexiangnan.github.io/). I received the Ph.D. degree from National University of Defense Technology in 2025, supervised by Prof. Honghui Chen (陈洪辉) and Prof. [Fei Cai (蔡飞)](https://scholar.google.com/citations?user=BjaVKTwAAAAJ&hl=zh-CN). I was also a visiting Ph.D. student at Tsinghua University from 2023 to 2024, advised by Prof. [Yong Li (李勇)](https://fi.ee.tsinghua.edu.cn/~liyong/) and Prof. [Chen Gao (高宸)](https://fi.ee.tsinghua.edu.cn/~gaochen/). My research interest includes complex networks, graph analytics and recommender systems. I have published over 40 papers including top-tier journals and conferences such as TOIS, SIGIR, WWW, etc. If you are seeking any form of academic cooperation, please feel free to email me at [panzhiqiang@nudt.edu.cn](mailto:panzhiqiang@nudt.edu.cn).
+I am currently an associate professor at the National Key Laboratory of Information Systems Engineering (信息系统工程全国重点实验室), College of Systems Engineering (系统工程学院), National University of Defense Technology. I am also a postdoctoral researcher at the Lab for Data Science (数据科学实验室), School of Artificial Intelligence and Data Science (人工智能与数据科学学院), University of Science and Technology of China, advised by Prof. [Yaonan Wang (王耀南)](https://ngcee.hnu.edu.cn/szdw/dsdw/xnbssds/rgzn/wyn.htm) and Prof. [Xiangnan He (何向南)](https://hexiangnan.github.io/). I received the Ph.D. degree from National University of Defense Technology in 2025, supervised by Prof. Honghui Chen (陈洪辉) and Prof. [Fei Cai (蔡飞)](https://scholar.google.com/citations?user=BjaVKTwAAAAJ&hl=zh-CN). I was also a visiting Ph.D. student at Tsinghua University from 2023 to 2024, advised by Prof. [Yong Li (李勇)](https://fi.ee.tsinghua.edu.cn/~liyong/) and Prof. [Chen Gao (高宸)](https://fi.ee.tsinghua.edu.cn/~gaochen/). My research interest includes complex networks, graph analytics and recommender systems. I have published over 40 papers including top-tier journals and conferences such as TOIS, SIGIR, WWW, etc. If you are seeking any form of academic cooperation, please feel free to email me at [panzhiqiang@nudt.edu.cn](mailto:panzhiqiang@nudt.edu.cn).
 
 # 🔥 News
 - *2026.10*: &nbsp; One paper is accepted by Neural Networks. Congrats to Lin.
@@ -47,8 +47,9 @@ I am currently a lecturer at the National Key Laboratory of Information Systems 
 - National Postdoctoral Innovation Talent Support Program (国家博士后创新人才支持计划), 2026-2028, PI
 
 # 📖 Educations and Experiences
+- *2026.12 - Present*, Associate Professor, National University of Defense Technology.
 - *2026.07 - Present*, Postdoc, University of Science and Technology of China.
-- *2025.07 - Present*, Lecturer, National University of Defense Technology.
+- *2025.07 - 2026.11*, Lecturer, National University of Defense Technology.
 - *2022.03 - 2025.06*, Ph.D., National University of Defense Technology.
 - *2019.09 - 2021.12*, Master, National University of Defense Technology.
 - *2015.09 - 2019.06*, Bachelor, National University of Defense Technology.
